@@ -3,17 +3,20 @@
   "version": "1.0.0",
   "private": true,
   "description": "Takar Ternak: alat hitung praktikum peternakan untuk sapi, unggas, dan babi",
+  "engines": {
+    "node": ">=22.0.0"
+  },
   "scripts": {
     "sync": "cap sync android",
     "open": "cap open android",
     "icons": "capacitor-assets generate --android"
   },
   "dependencies": {
-    "@capacitor/android": "8.5.2",
-    "@capacitor/core": "8.5.2"
+    "@capacitor/android": "8.7.1",
+    "@capacitor/core": "8.7.1"
   },
   "devDependencies": {
-    "@capacitor/assets": "3.0.5",
-    "@capacitor/cli": "8.5.2"
+    "@capacitor/assets": "4.0.0",
+    "@capacitor/cli": "8.7.1"
   }
 }

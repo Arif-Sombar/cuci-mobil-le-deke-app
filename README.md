@@ -17,6 +17,8 @@ Mulai dari `docs/PANDUAN.md`. Di sana ada langkah dari membuka proyek sampai uji
 
 ## Perintah singkat
 
+Butuh Node.js 22 atau lebih baru (syarat Capacitor CLI 8).
+
 ```
 npm install            # sekali saja, mengunduh Capacitor
 npx cap sync android   # salin isi www/ ke proyek Android
